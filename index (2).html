@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f4">
+<title>For Arti ❤️</title>
+<style>
+:root{--pink:#f6a9bd;--deep:#c94f78;--cream:#fffaf5;--ink:#6b4352}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 7%,transparent 30%),linear-gradient(135deg,#fff1f4,#fce3ed 55%,#fff8ef);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
+.glow{position:fixed;width:240px;height:240px;border-radius:50%;filter:blur(55px);opacity:.45;pointer-events:none;background:#f7b6ca;top:8%;left:-90px}
+.glow.two{background:#f9d9a9;top:auto;left:auto;right:-100px;bottom:5%}
+.card{width:min(100%,570px);text-align:center;position:relative;z-index:1}
+.kicker{font:600 11px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#bd718b}
+h1{font-size:clamp(32px,7vw,50px);font-weight:normal;margin:12px 0 8px;color:#a9476b}
+.subtitle{font-size:16px;color:#8d6876;margin:0 0 30px}
+.envelope-wrap{height:260px;display:grid;place-items:center;perspective:1000px;cursor:pointer;outline:none}
+.envelope{width:min(330px,82vw);height:205px;position:relative;filter:drop-shadow(0 18px 18px #b85b7b25);transition:transform .4s}
+.envelope:hover{transform:translateY(-5px)}
+.env-back{position:absolute;inset:0;background:#e99bb2;border-radius:8px}
+.letter-peek{position:absolute;left:8%;width:84%;height:175px;bottom:12px;background:#fffdf9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#bd6685;font-size:20px;transition:transform 1s cubic-bezier(.2,.8,.2,1);box-shadow:0 2px 10px #9e49631c}
+.env-front{position:absolute;inset:0;background:#f4b4c6;clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);border-radius:8px}
+.env-side{position:absolute;inset:0;background:#f8c6d2;clip-path:polygon(0 0,50% 58%,0 100%);border-radius:8px}
+.env-side.right{clip-path:polygon(100% 0,50% 58%,100% 100%);background:#edabc0}
+.flap{position:absolute;inset:0;background:#f9d0da;clip-path:polygon(0 0,100% 0,50% 61%);transform-origin:top;transition:transform .8s ease;z-index:5;border-radius:8px}
+.seal{position:absolute;z-index:6;left:50%;top:53%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;background:#c95e80;color:white;display:grid;place-items:center;font-size:21px;box-shadow:0 3px 8px #9d42604a;transition:opacity .3s}
+.tap{font:600 12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#b75d7c;margin-top:2px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.5}}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .seal{opacity:0}
+.open .letter-peek{transform:translateY(-112px);transition-delay:.35s}
+.letter{display:none;background:#fffdf9;border:1px solid #f5d6df;border-radius:20px;padding:clamp(24px,6vw,42px);box-shadow:0 18px 55px #b85b7b20;margin-top:14px;animation:rise .9s both}
+.opened .letter{display:block}
+.opened .envelope-wrap,.opened .tap,.opened .subtitle,.opened .kicker{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.letter .tiny{font-size:25px;color:#d77e9b}
+.letter h2{font-weight:normal;font-size:clamp(29px,7vw,42px);color:#b64e73;margin:10px 0}
+.message{font-size:17px;line-height:1.8;color:#795665}
+.divider{color:#e49ab0;letter-spacing:7px;margin:22px 0}
+.shayari{font-size:18px;line-height:1.9;color:#a34f70;font-style:italic;margin:0}
+.sign{margin-top:25px;font-size:15px;color:#987281}
+.signature{font-size:25px;color:#c45b80;margin-top:6px}
+button{border:0;background:#c95e80;color:white;border-radius:30px;padding:13px 23px;font:600 12px Arial,sans-serif;letter-spacing:1px;margin-top:24px;cursor:pointer;box-shadow:0 7px 18px #c95e8035}
+button:hover{background:#b84d70}
+#extra{display:none;margin-top:18px;font-size:17px;line-height:1.7;color:#a34f70}
+.heart{position:fixed;bottom:-30px;color:#e58eaa;opacity:.55;animation:floatUp linear forwards;pointer-events:none;z-index:0}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+footer{font:11px Arial,sans-serif;color:#b18a98;margin-top:28px;letter-spacing:1px}
+@media(max-width:420px){.envelope-wrap{height:235px}.envelope{height:180px}.letter-peek{height:155px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="glow two"></div>
+<main>
+<section class="card" id="card">
+  <div class="kicker">A little surprise, made with love</div>
+  <h1>For my dearest Arti <span style="font-size:.7em">♡</span></h1>
+  <p class="subtitle">A little envelope, carrying a whole lot of love.</p>
+  <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open your birthday letter">
+    <div class="envelope">
+      <div class="env-back"></div>
+      <div class="letter-peek">For you, Arti ♡</div>
+      <div class="env-side"></div><div class="env-side right"></div>
+      <div class="env-front"></div><div class="flap"></div><div class="seal">♥</div>
+    </div>
+  </div>
+  <div class="tap">✧ Tap the envelope to open ✧</div>
+  <article class="letter" id="letter">
+    <div class="tiny">✿  ♡  ✿</div>
+    <h2>Happy Birthday, Arti!</h2>
+    <p class="message">
+      Meri pyaari Arti,<br>
+      Tum meri zindagi ka woh khoobsूरत hissa ho, jiske hone se har din khaas lagta hai.
+      Tumhari muskurahat meri khushi hai aur tumhara saath meri sabse pyaari daulat.
+      Dua hai tumhari zindagi hamesha pyaar, sukoon, sehat aur dher saari khushiyon se bhari rahe.
+      Aaj ka din tumhari tarah hi khoobsurat ho. ❤️
+    </p>
+    <div class="divider">♡　✧　♡</div>
+    <p class="shayari">
+      Teri hansi se roshan meri har shaam rahe,<br>
+      Tere naam se shuru har subah ka paighaam rahe.<br>
+      Khushiyon se saja rahe tera har ek pal,<br>
+      Meri har dua mein bas tera hi naam rahe. ❤️
+    </p>
+    <div class="sign">Hamesha tumhara,</div>
+    <div class="signature">With all my love ♡</div>
+    <button id="surprise">ONE MORE SURPRISE ✨</button>
+    <div id="extra">Arti, duniya mein laakh khoobsurat cheezein hongi,<br>par mere liye sabse khoobsurat ehsaas <b>tum</b> ho.<br>Happy Birthday, my love! 💗</div>
+  </article>
+  <footer>MADE WITH ♡ JUST FOR YOU</footer>
+</section>
+</main>
+<script>
+const card=document.getElementById('card'), envelope=document.getElementById('envelope');
+function openLetter(){if(card.classList.contains('opened'))return;envelope.classList.add('open');setTimeout(()=>{card.classList.add('opened');burst();},950)}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+document.getElementById('surprise').addEventListener('click',()=>{document.getElementById('extra').style.display='block';burst(24)});
+function heart(){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✿','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*18)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),10500)}
+setInterval(heart,900);
+function burst(n=14){for(let i=0;i<n;i++)setTimeout(heart,i*65)}
+</script>
+</body>
+</html>
